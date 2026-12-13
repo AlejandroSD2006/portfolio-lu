@@ -19,7 +19,7 @@
     "title1": "Makeup that still looks like",
     "title2": "you",
     "title3": ".",
-    "sub": "I'm Lucía. I do makeup in hair salons and for private clients, and I film a lot of it too.",
+    "sub": "I'm Lucía. I do makeup in beauty salons and for private clients, and I film a lot of it too.",
     "cta1": "Book me",
     "cta2": "See my work",
     "scroll": "Scroll"
@@ -27,11 +27,11 @@
   "about": {
     "eyebrow": "About",
     "title": "Hi, I'm Lucía.",
-    "p1": "I'm a makeup artist. My week is split between hair salons and clients who book me directly.",
+    "p1": "I'm a makeup artist. My week is split between beauty salons and clients who book me directly.",
     "p2": "I don't want anyone leaving my chair looking like someone else. We talk about what you like and what you'd never wear, and I build the look from there.",
     "p3": "I also really like filming makeup. Tutorials, transformations, reels: if I can point a camera at it, I will.",
     "tags": [
-      "Hair salons",
+      "Beauty salons",
       "Private clients",
       "Makeup videos"
     ]
@@ -50,7 +50,7 @@
     "sub": "Pick whatever fits and we'll figure out the rest.",
     "items": [
       {
-        "title": "Hair salons",
+        "title": "Beauty salons",
         "text": "I do the makeup at the salon, so clients walk out with hair and makeup done in the same visit."
       },
       {

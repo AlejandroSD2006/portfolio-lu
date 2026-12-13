@@ -19,7 +19,7 @@
     "title1": "Un maquillaje que sigue pareciéndose a",
     "title2": "ti",
     "title3": ".",
-    "sub": "Soy Lucía. Maquillo en peluquerías y a clientas particulares, y grabo bastante de lo que hago.",
+    "sub": "Soy Lucía. Maquillo en salones de belleza y a clientas particulares, y grabo bastante de lo que hago.",
     "cta1": "Reserva conmigo",
     "cta2": "Ver mi trabajo",
     "scroll": "Desliza"
@@ -27,11 +27,11 @@
   "about": {
     "eyebrow": "Sobre mí",
     "title": "Hola, soy Lucía.",
-    "p1": "Soy maquilladora. Mi semana se reparte entre peluquerías y clientas que me reservan directamente.",
+    "p1": "Soy maquilladora. Mi semana se reparte entre salones de belleza y clientas que me reservan directamente.",
     "p2": "No quiero que nadie salga de mi silla pareciendo otra persona. Hablamos de lo que te gusta y de lo que no te pondrías nunca, y a partir de ahí monto el look.",
     "p3": "Además me encanta grabar maquillaje: tutoriales, transformaciones, reels. Si puedo ponerle una cámara delante, lo hago.",
     "tags": [
-      "Peluquerías",
+      "Salones de belleza",
       "Clientas particulares",
       "Vídeos de maquillaje"
     ]
@@ -50,7 +50,7 @@
     "sub": "Elige lo que te encaje y lo demás lo vamos viendo.",
     "items": [
       {
-        "title": "Peluquerías",
+        "title": "Salones de belleza",
         "text": "Maquillo en el salón para que la clienta salga con el pelo y el maquillaje hechos en la misma visita."
       },
       {
