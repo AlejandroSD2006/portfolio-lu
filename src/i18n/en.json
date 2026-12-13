@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "skip": "Skip to content"
+  },
+  "nav": {
+    "about": "About",
+    "brands": "Brands",
+    "services": "Services",
+    "gallery": "Gallery",
+    "videos": "Videos",
+    "contact": "Contact",
+    "book": "Book me",
+    "theme": "Toggle light / dark mode",
+    "lang": "Language",
+    "menu": "Menu"
+  },
+  "hero": {
+    "eyebrow": "Makeup artist, @xiromakeup",
+    "title1": "Makeup that still looks like",
+    "title2": "you",
+    "title3": ".",
+    "sub": "I'm Lucía. I do makeup in hair salons and for private clients, and I film a lot of it too.",
+    "cta1": "Book me",
+    "cta2": "See my work",
+    "scroll": "Scroll"
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "Hi, I'm Lucía.",
+    "p1": "I'm a makeup artist. My week is split between hair salons and clients who book me directly.",
+    "p2": "I don't want anyone leaving my chair looking like someone else. We talk about what you like and what you'd never wear, and I build the look from there.",
+    "p3": "I also really like filming makeup. Tutorials, transformations, reels: if I can point a camera at it, I will.",
+    "tags": [
+      "Hair salons",
+      "Private clients",
+      "Makeup videos"
+    ]
+  },
+  "brands": {
+    "eyebrow": "Collaborations",
+    "title": "Brands I've worked with",
+    "sub": "Two brands I've had the chance to work with.",
+    "oulac": "Oulac Cosmetics",
+    "bewell": "Bewell",
+    "role": "Collaboration"
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "What I do",
+    "sub": "Pick whatever fits and we'll figure out the rest.",
+    "items": [
+      {
+        "title": "Hair salons",
+        "text": "I do the makeup at the salon, so clients walk out with hair and makeup done in the same visit."
+      },
+      {
+        "title": "Private clients",
+        "text": "Makeup for you, whether it's for a night out, a photo or just because. Tell me what you have in mind and I'll take it from there."
+      },
+      {
+        "title": "Events",
+        "text": "Parties, celebrations, any day that matters. Tell me the date and the outfit and I'll plan the look around them."
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "Some of my work",
+    "sub": "A few looks, by category.",
+    "open": "Open photo",
+    "close": "Close",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "sameLook": "Same look",
+    "count": "of",
+    "hint": "Hover over the photos",
+    "all": "All",
+    "groups": {
+      "glam": {
+        "title": "Glam",
+        "desc": "Polished, luminous looks: graphic liner, rosy cheeks and soft smoky shadows."
+      },
+      "ahumado": {
+        "title": "Smoky",
+        "desc": "Bronze and evening smoky eyes with berry and caramel lips."
+      },
+      "natural": {
+        "title": "Natural",
+        "desc": "Light, easy makeup that lets the skin show."
+      },
+      "colorido": {
+        "title": "Colourful",
+        "desc": "Green eyeshadow with a nude lip."
+      }
+    },
+    "photos": "photos",
+    "photo1": "photo"
+  },
+  "videos": {
+    "eyebrow": "Videos",
+    "title": "Makeup on video",
+    "sub": "Tutorials, transformations and reels are my favourite things to make.",
+    "play": "Play video",
+    "reel1": "Brows, behind the scenes",
+    "follow": "More on Instagram",
+    "reel2": "Smoky eyes, behind the scenes"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk",
+    "sub": "Message me wherever is easiest and tell me what you have in mind.",
+    "instagram": "Instagram",
+    "whatsapp": "WhatsApp",
+    "email": "Email"
+  },
+  "footer": {
+    "rights": "Lucía Jiménez Romero (xiromakeup)",
+    "top": "Back to top"
+  }
+}

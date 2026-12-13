@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      // Evita el parpadeo: tema e idioma antes del primer pintado
+      (function () {
+        try {
+          var t = localStorage.getItem('xm-theme');
+          if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          var l = localStorage.getItem('xm-lang');
+          if (!l) { var n = (navigator.languages && navigator.languages[0]) || navigator.language || 'en'; l = /^es/i.test(n) ? 'es' : 'en'; }
+          var d = document.documentElement;
+          d.setAttribute('data-theme', t); d.lang = l;
+          document.querySelector('meta[name=theme-color]').setAttribute('content', t === 'dark' ? '#0f0b0d' : '#faf5f2');
+        } catch (e) {}
+      })();
+    </script>
+    <meta name="theme-color" content="#faf5f2" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Lucía Jiménez Romero (xiromakeup), makeup artist</title>
+    <meta name="description" content="Lucía Jiménez Romero (@xiromakeup), makeup artist for hair salons, private clients and events. Makeup that still looks like you." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Lucía Jiménez Romero (xiromakeup)" />
+    <meta property="og:description" content="Makeup artist for hair salons, private clients and events." />
+    <meta property="og:image" content="/img/glam-curls-2-1200.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- TODO: añadir <link rel="canonical"> y og:url cuando se sepa el dominio definitivo -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Lucía Jiménez Romero",
+        "alternateName": "xiromakeup",
+        "jobTitle": "Professional makeup artist",
+        "sameAs": ["https://www.instagram.com/xiromakeup/"],
+        "knowsAbout": ["Makeup artistry", "Bridal and event makeup", "Makeup videos"]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

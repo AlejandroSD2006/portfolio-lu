@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "skip": "Saltar al contenido"
+  },
+  "nav": {
+    "about": "Sobre mí",
+    "brands": "Marcas",
+    "services": "Servicios",
+    "gallery": "Galería",
+    "videos": "Vídeos",
+    "contact": "Contacto",
+    "book": "Reserva conmigo",
+    "theme": "Cambiar modo claro / oscuro",
+    "lang": "Idioma",
+    "menu": "Menú"
+  },
+  "hero": {
+    "eyebrow": "Maquilladora, @xiromakeup",
+    "title1": "Un maquillaje que sigue pareciéndose a",
+    "title2": "ti",
+    "title3": ".",
+    "sub": "Soy Lucía. Maquillo en peluquerías y a clientas particulares, y grabo bastante de lo que hago.",
+    "cta1": "Reserva conmigo",
+    "cta2": "Ver mi trabajo",
+    "scroll": "Desliza"
+  },
+  "about": {
+    "eyebrow": "Sobre mí",
+    "title": "Hola, soy Lucía.",
+    "p1": "Soy maquilladora. Mi semana se reparte entre peluquerías y clientas que me reservan directamente.",
+    "p2": "No quiero que nadie salga de mi silla pareciendo otra persona. Hablamos de lo que te gusta y de lo que no te pondrías nunca, y a partir de ahí monto el look.",
+    "p3": "Además me encanta grabar maquillaje: tutoriales, transformaciones, reels. Si puedo ponerle una cámara delante, lo hago.",
+    "tags": [
+      "Peluquerías",
+      "Clientas particulares",
+      "Vídeos de maquillaje"
+    ]
+  },
+  "brands": {
+    "eyebrow": "Colaboraciones",
+    "title": "Marcas con las que he trabajado",
+    "sub": "He tenido la suerte de colaborar con dos marcas.",
+    "oulac": "Oulac Cosmetics",
+    "bewell": "Bewell",
+    "role": "Colaboración"
+  },
+  "services": {
+    "eyebrow": "Servicios",
+    "title": "Qué hago",
+    "sub": "Elige lo que te encaje y lo demás lo vamos viendo.",
+    "items": [
+      {
+        "title": "Peluquerías",
+        "text": "Maquillo en el salón para que la clienta salga con el pelo y el maquillaje hechos en la misma visita."
+      },
+      {
+        "title": "Clientas particulares",
+        "text": "Maquillaje para ti, sea para una noche de fiesta, una foto o porque sí. Cuéntame qué tienes en mente y yo me encargo."
+      },
+      {
+        "title": "Eventos",
+        "text": "Fiestas, celebraciones, cualquier día importante. Dime la fecha y el outfit y preparo el look pensando en eso."
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Galería",
+    "title": "Algunos de mis trabajos",
+    "sub": "Unos cuantos looks, por categorías.",
+    "open": "Abrir foto",
+    "close": "Cerrar",
+    "prev": "Foto anterior",
+    "next": "Foto siguiente",
+    "sameLook": "Mismo look",
+    "count": "de",
+    "hint": "Pasa el ratón por las fotos",
+    "all": "Todas",
+    "groups": {
+      "glam": {
+        "title": "Glam",
+        "desc": "Looks cuidados y luminosos: eyeliner gráfico, mejillas rosadas y sombras ahumadas suaves."
+      },
+      "ahumado": {
+        "title": "Ahumado",
+        "desc": "Ahumados en bronce y de noche, con labios berry y caramelo."
+      },
+      "natural": {
+        "title": "Natural",
+        "desc": "Maquillaje ligero y fácil que deja ver la piel."
+      },
+      "colorido": {
+        "title": "Colorido",
+        "desc": "Sombra verde con labio nude."
+      }
+    },
+    "photos": "fotos",
+    "photo1": "foto"
+  },
+  "videos": {
+    "eyebrow": "Vídeos",
+    "title": "Maquillaje en vídeo",
+    "sub": "Los tutoriales, las transformaciones y los reels son lo que más me gusta hacer.",
+    "play": "Reproducir vídeo",
+    "reel1": "Cejas, entre bambalinas",
+    "follow": "Más en Instagram",
+    "reel2": "Ojos ahumados, entre bambalinas"
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Hablemos",
+    "sub": "Escríbeme por donde te venga mejor y cuéntame qué tienes en mente.",
+    "instagram": "Instagram",
+    "whatsapp": "WhatsApp",
+    "email": "Correo"
+  },
+  "footer": {
+    "rights": "Lucía Jiménez Romero (xiromakeup)",
+    "top": "Volver arriba"
+  }
+}

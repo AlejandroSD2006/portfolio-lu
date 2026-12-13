@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# TODO: añadir Sitemap cuando se conozca el dominio

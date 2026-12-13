@@ -1,0 +1,279 @@
+[
+  {
+    "id": "glam-curls-1",
+    "look": "curls",
+    "category": "glam",
+    "gallery": true,
+    "w": 1600,
+    "h": 2133,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "color": "#b8b8a8",
+    "alt": {
+      "en": "Turquoise graphic liner and glowy complexion, curly hair, head tilted",
+      "es": "Eyeliner gráfico turquesa y cutis glowy, pelo rizado y cabeza ladeada"
+    }
+  },
+  {
+    "id": "glam-curls-2",
+    "look": "curls",
+    "category": "glam",
+    "gallery": true,
+    "w": 1600,
+    "h": 2062,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "color": "#181818",
+    "alt": {
+      "en": "Glossy glam look with blue-green liner and sculpted cheeks",
+      "es": "Look glam con eyeliner azul verdoso y pómulos esculpidos"
+    }
+  },
+  {
+    "id": "glam-auburn",
+    "look": "auburn",
+    "category": "glam",
+    "gallery": true,
+    "w": 1600,
+    "h": 2133,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "color": "#180808",
+    "alt": {
+      "en": "Rosy cheeks, freckles left visible and a terracotta lip, shot from above",
+      "es": "Mejillas rosadas, pecas a la vista y labio terracota, foto en picado"
+    }
+  },
+  {
+    "id": "glam-shirt-1",
+    "look": "shirt",
+    "category": "glam",
+    "gallery": true,
+    "w": 1600,
+    "h": 2133,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "color": "#b8b8b8",
+    "alt": {
+      "en": "Soft grey smoky eyeshadow and a rose lip, straight brown hair and a white collared shirt",
+      "es": "Sombra ahumada gris suave y labio rosa, pelo liso castaño y camisa blanca de cuello"
+    }
+  },
+  {
+    "id": "glam-shirt-2",
+    "look": "shirt",
+    "category": "glam",
+    "gallery": true,
+    "w": 1600,
+    "h": 2133,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "color": "#a8a8a8",
+    "alt": {
+      "en": "Eyes closed to show the smoky shadow and a rose lip",
+      "es": "Ojos cerrados para ver la sombra ahumada y el labio rosa"
+    }
+  },
+  {
+    "id": "glam-shirt-3",
+    "look": "shirt",
+    "category": "glam",
+    "gallery": true,
+    "w": 1600,
+    "h": 2133,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "color": "#a8a8a8",
+    "alt": {
+      "en": "Smoky eyes and a rose lip with a hand in the hair",
+      "es": "Ojos ahumados y labio rosa con la mano en el pelo"
+    }
+  },
+  {
+    "id": "smoky-bronze-1",
+    "look": "bronze",
+    "category": "ahumado",
+    "gallery": true,
+    "w": 1600,
+    "h": 2133,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "color": "#080808",
+    "alt": {
+      "en": "Soft bronze smoky eye with a berry lip, hair in a loose dark wave",
+      "es": "Ahumado suave en tonos bronce con labios berry y melena oscura ondulada"
+    }
+  },
+  {
+    "id": "smoky-bronze-2",
+    "look": "bronze",
+    "category": "ahumado",
+    "gallery": true,
+    "w": 1440,
+    "h": 1920,
+    "widths": [
+      480,
+      800,
+      1200,
+      1440
+    ],
+    "color": "#080808",
+    "alt": {
+      "en": "Bronze smoky eyes and a brick-red lip, three-quarter profile",
+      "es": "Ojos ahumados bronce y labio rojo ladrillo, de tres cuartos"
+    }
+  },
+  {
+    "id": "night-profile-1",
+    "look": "night",
+    "category": "ahumado",
+    "gallery": true,
+    "w": 900,
+    "h": 1600,
+    "widths": [
+      480,
+      800,
+      900
+    ],
+    "color": "#b8a898",
+    "alt": {
+      "en": "Evening smoky eye with sculpted cheeks and a caramel lip, profile view",
+      "es": "Ojo ahumado de noche con pómulos marcados y labio caramelo, de perfil"
+    }
+  },
+  {
+    "id": "night-profile-2",
+    "look": "night",
+    "category": "ahumado",
+    "gallery": true,
+    "w": 900,
+    "h": 1600,
+    "widths": [
+      480,
+      800,
+      900
+    ],
+    "color": "#181818",
+    "alt": {
+      "en": "Smoky eyeshadow and a warm glossy lip, face turned to the side",
+      "es": "Sombras ahumadas y labios cálidos con brillo, rostro de lado"
+    }
+  },
+  {
+    "id": "soft-balayage-1",
+    "look": "balayage",
+    "category": "natural",
+    "gallery": true,
+    "w": 700,
+    "h": 739,
+    "widths": [
+      480,
+      700
+    ],
+    "color": "#b8b8a8",
+    "alt": {
+      "en": "Fresh natural makeup with warm peach tones and a glossy nude lip",
+      "es": "Maquillaje natural y fresco en tonos melocotón con labio nude brillante"
+    }
+  },
+  {
+    "id": "soft-balayage-2",
+    "look": "balayage",
+    "category": "natural",
+    "gallery": true,
+    "w": 675,
+    "h": 787,
+    "widths": [
+      480,
+      675
+    ],
+    "color": "#c8c8b8",
+    "alt": {
+      "en": "Natural makeup in profile with defined lashes and a soft blush",
+      "es": "Maquillaje natural de perfil con pestañas definidas y colorete suave"
+    }
+  },
+  {
+    "id": "color-green-2",
+    "look": "green",
+    "category": "colorido",
+    "gallery": true,
+    "w": 1600,
+    "h": 2133,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "color": "#a8a898",
+    "alt": {
+      "en": "Green eyeshadow looking straight at the camera, gold chain necklace",
+      "es": "Sombra verde mirando a cámara, con collar de cadena dorada"
+    }
+  },
+  {
+    "id": "color-green-4",
+    "look": "green",
+    "category": "colorido",
+    "gallery": true,
+    "w": 1600,
+    "h": 2844,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ],
+    "color": "#a89888",
+    "alt": {
+      "en": "Profile of the green eyeshadow with eyes closed, pink lace top",
+      "es": "Perfil de la sombra verde con los ojos cerrados y top de encaje rosa"
+    }
+  },
+  {
+    "id": "lucia-portrait",
+    "look": "lucia",
+    "category": "lucia",
+    "gallery": false,
+    "w": 788,
+    "h": 1152,
+    "widths": [
+      480,
+      788
+    ],
+    "color": "#180808",
+    "alt": {
+      "en": "Portrait of Lucía, the makeup artist, wearing a dark smoky eye and a glossy terracotta lip with a short fringe",
+      "es": "Retrato de Lucía, la maquilladora, con ojo ahumado oscuro, labio terracota brillante y flequillo corto"
+    }
+  }
+]
